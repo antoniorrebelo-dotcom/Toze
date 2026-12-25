@@ -705,7 +705,7 @@ p, dd, li { text-wrap: pretty; }
 .evento:nth-child(even) .evento-logo { transform: rotate(2deg); }
 .evento-meta { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0 0 16px; }
 .evento-meta div { display: flex; flex-direction: column; gap: 2px; }
-.evento-meta dt { font: 900 16px/1 var(--font-display); text-transform: uppercase; color: var(--roxo); }
+.evento-meta dt { font: 900 16px/1 var(--font-display); text-transform: uppercase; color: var(--tinta); opacity: .75; }
 .evento-meta dd { margin: 0; font-weight: 800; }
 @media (max-width: 720px) { .evento-logo { width: 160px; height: 160px; } }
 
@@ -795,3 +795,6 @@ input, select, textarea { font-size: max(16px, 1em); }
 .gestao-info select { font-size: 16px; }
 /* Feedback ao tocar (no telemóvel não há "passar o rato") */
 .cartaz-ano:active, .contactos-lista a:active, .coco-choice:active, .momentos a:active, .faixa-anos button:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--tinta); }
+/* textos imprevisíveis (nomes, emails, mensagens): partem em vez de rebentar o cartão */
+.gestao-info p, .gestao-msg-topo, .gestao-msg-topo a, .contactos-valor, .enviar-obrigado { overflow-wrap: anywhere; }
+.gestao-botoes { flex-wrap: wrap; }
