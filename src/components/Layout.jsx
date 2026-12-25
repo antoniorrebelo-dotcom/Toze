@@ -1,9 +1,10 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { useAuth } from "../auth";
 import Letras from "../assets/os-viscondes-letras.png";
 import ErrorBoundary from "./ErrorBoundary";
 import { CONTACTOS } from "../content/contactos";
+import { tituloDaPagina } from "../titulos";
 
 const LINKS = [
   { to: "/", label: "Início", end: true },
@@ -19,6 +20,9 @@ export default function Layout() {
   const { user, logout } = useAuth();
   const { pathname } = useLocation();
   const wide = pathname === "/cocoloto/gestao" && user;
+  useEffect(() => {
+    document.title = tituloDaPagina(pathname);
+  }, [pathname]);
 
   return (
     <div className="page">
