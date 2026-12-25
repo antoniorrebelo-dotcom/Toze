@@ -116,6 +116,8 @@ primeiras fotos e um botão "Ver galeria". Sem fotos, o botão não aparece.
    ```
    `alt` é uma frase curta a descrever a foto. Aparece por baixo da foto ampliada e ajuda
    quem não consegue ver a imagem.
+5. Gere as miniaturas (as versões pequenas que aparecem nas grelhas, para gastar menos dados
+   no telemóvel): `npm run miniaturas`. Sem este passo a foto aparece na mesma, só mais pesada.
 
 ### Pôr um vídeo do YouTube
 
@@ -181,3 +183,15 @@ Cada alteração também gera um ZIP:
 2. Em **Artifacts**, descarregue **osviscondes-hostinger**.
 3. No Gestor de Ficheiros da Hostinger, extraia-o dentro do `public_html`, substituindo os ficheiros.
    **Atenção:** este ZIP não traz o `api/config.php`, e isso é de propósito. Não apague o que já lá está.
+
+## Páginas e áreas novas (revisão de dezembro de 2026)
+
+- **Contactos** (`/#/contactos`): formulário de mensagem e envio de fotos pelo público.
+  O link curto `osviscondes.com/#/enviar` vai direto ao formulário das fotos.
+- **Área da organização** (`/#/gestao`): entrada única para a gestão das fotos e mensagens
+  e para o sorteio do Cocoloto. Há um link discreto no rodapé.
+- **Cocoloto** (`/#/cocoloto`): o texto das regras está em `src/content/regras.js` e os prémios
+  em `src/content/premios.js`. As fotos do Cocoloto aparecem quando forem aprovadas na gestão.
+- **Contagem para o Carnaval**: a data está no topo de `src/components/ContagemCarnaval.jsx`.
+- **Imagem de partilha** (o que aparece quando o link é partilhado no Facebook ou no WhatsApp):
+  `public/partilha.jpg`, com 1200 × 630 píxeis.

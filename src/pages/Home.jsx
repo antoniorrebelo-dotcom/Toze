@@ -5,6 +5,7 @@ import LogoAntigo from "../assets/logo-viscondes-antigo.webp";
 import { EVENTOS } from "../content/eventos";
 import { CARNAVAL } from "../content/carnaval";
 import MaquinaNodoa from "../components/MaquinaNodoa";
+import { miniatura } from "../miniaturas";
 import ContagemCarnaval from "../components/ContagemCarnaval";
 import VideoInicio from "../assets/inicio-video.mp4";
 import VideoInicioCapa from "../assets/inicio-video-capa.jpg";
@@ -125,7 +126,7 @@ export default function Home() {
           {MOMENTOS.map((m) => (
             <li key={m.ano}>
               <Link to={`/galeria/carnaval/${m.ano}`}>
-                <img src={m.src} alt={`Os Viscondes no Carnaval ${m.ano}`} loading="lazy" width="1200" height="800" />
+                <img src={miniatura(m.src)} alt={`Os Viscondes no Carnaval ${m.ano}`} loading="lazy" width="480" height="320" />
                 <span>{m.ano}</span>
               </Link>
             </li>

@@ -10,7 +10,8 @@
     "hash-password": "node scripts/hash-password.mjs",
     "dev:api": "node scripts/dev-api.mjs",
     "new-secret": "node scripts/new-secret.mjs",
-    "build:hostinger": "node scripts/build-hostinger.mjs"
+    "build:hostinger": "node scripts/build-hostinger.mjs",
+    "miniaturas": "python3 scripts/miniaturas.py"
   },
   "dependencies": {
     "@netlify/blobs": "11.1.4",

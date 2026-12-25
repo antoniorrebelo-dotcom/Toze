@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { miniatura } from "../miniaturas";
 
 // Grelha de fotos; ao clicar abre em grande, com anterior/seguinte.
 export default function Galeria({ fotos }) {
@@ -9,12 +10,26 @@ export default function Galeria({ fotos }) {
     [fotos.length]
   );
   const botaoFechar = useRef(null);
+  const origem = useRef(null);
   const toque = useRef(null);
 
   useEffect(() => {
-    if (aberta === null) return;
+    if (aberta === null) {
+      origem.current?.focus();
+      return;
+    }
     botaoFechar.current?.focus();
     const onKey = (e) => {
+      // o Tab fica dentro do visor (não vai parar à página por trás)
+      if (e.key === "Tab") {
+        const botoes = [...document.querySelectorAll(".visor button")];
+        if (botoes.length) {
+          const i = botoes.indexOf(document.activeElement);
+          const prox = e.shiftKey ? (i <= 0 ? botoes.length - 1 : i - 1) : (i + 1) % botoes.length;
+          e.preventDefault();
+          botoes[prox].focus();
+        }
+      }
       if (e.key === "Escape") fechar();
       if (e.key === "ArrowRight") mover(1);
       if (e.key === "ArrowLeft") mover(-1);
@@ -32,8 +47,15 @@ export default function Galeria({ fotos }) {
       <ul className="galeria">
         {fotos.map((f, i) => (
           <li key={f.src}>
-            <button type="button" onClick={() => setAberta(i)} aria-label={`Abrir foto: ${f.alt}`}>
-              <img src={f.src} alt={f.alt} loading="lazy" />
+            <button
+              type="button"
+              onClick={(e) => {
+                origem.current = e.currentTarget;
+                setAberta(i);
+              }}
+              aria-label={`Abrir foto: ${f.alt}`}
+            >
+              <img src={miniatura(f.src)} alt={f.alt} loading="lazy" decoding="async" />
             </button>
           </li>
         ))}
