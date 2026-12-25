@@ -16,8 +16,8 @@ export default function GestaoEnvios() {
     if (!user)
       return (
         <Login
-          voltar="/"
-          voltarTexto="Início"
+          voltar="/gestao"
+          voltarTexto="Área da organização"
           texto="As mensagens e as fotos enviadas pelo público são só para a organização."
           logo={Logo}
           logoAlt="Os Viscondes"

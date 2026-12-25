@@ -80,6 +80,9 @@ export default function Layout() {
         <p>
           <strong>Os Viscondes</strong> · Salreu · fundado em 2007 · <Link to="/contactos">Contactos e envio de fotos</Link>
         </p>
+        <p className="rodape-org">
+          <Link to="/gestao">Área da organização</Link>
+        </p>
       </footer>
     </div>
   );

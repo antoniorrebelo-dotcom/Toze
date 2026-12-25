@@ -12,7 +12,7 @@ export default function PreviaGaleria({ fotos = [], videos = [], para, max = 3 }
   if (!fotos.length && !videos.length) return null;
   return (
     <div className="previa-galeria">
-      {fotos.length > 0 && (
+      {fotos.length > 0 && max > 0 && (
       <ul className="previa-fotos">
         {fotos.slice(0, max).map((f) => (
           <li key={f.src}>

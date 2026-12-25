@@ -38,7 +38,7 @@ function irParaAno(ano) {
 }
 
 export default function FaixaAnos() {
-  const anos = [...CARNAVAL].reverse(); // de 2008 para 2027
+  const anos = CARNAVAL; // de 2027 para 2008, pela mesma ordem da lista em baixo
   return (
     <nav className="faixa-anos" aria-label="Todos os anos">
       <ol>

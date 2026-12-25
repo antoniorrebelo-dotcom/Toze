@@ -16,6 +16,13 @@ export default function VideoYouTube({ id, titulo = "Vídeo", vertical = false }
         />
       ) : (
         <button type="button" className="yt-capa" onClick={() => setAberto(true)} aria-label={`Ver ${titulo}`}>
+          <img
+            className="yt-imagem"
+            src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
+            alt=""
+            loading="lazy"
+            onError={(e) => (e.currentTarget.style.display = "none")}
+          />
           <span className="yt-play" aria-hidden="true">▶</span>
           <span className="yt-rotulo">{titulo}</span>
         </button>

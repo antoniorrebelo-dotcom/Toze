@@ -25,20 +25,27 @@ export default function Eventos() {
               <h2>{e.name}</h2>
               <div className="evento-corpo">
                 {e.image && (
-                  <img
-                    className={(e.imageAlt ? "cartaz-evento" : "") + (e.imagePequena ? " pequena" : "")}
-                    src={e.image}
-                    alt={e.imageAlt || ""}
-                    loading="lazy"
-                  />
+                  <span className="evento-logo">
+                    <img src={e.image} alt={e.imageAlt || ""} loading="lazy" width={e.imageW} height={e.imageH} />
+                  </span>
                 )}
                 <div>
                   <p>{e.text}</p>
                   {(e.when || e.where) && (
-                    <p className="evento-meta">
-                      {e.when && <span>Quando: {e.when}</span>}
-                      {e.where && <span>Onde: {e.where}</span>}
-                    </p>
+                    <dl className="evento-meta">
+                      {e.when && (
+                        <div>
+                          <dt>Quando</dt>
+                          <dd>{e.when}</dd>
+                        </div>
+                      )}
+                      {e.where && (
+                        <div>
+                          <dt>Onde</dt>
+                          <dd>{e.where}</dd>
+                        </div>
+                      )}
+                    </dl>
                   )}
                   <PreviaGaleria fotos={e.fotos} videos={e.videos} para={`/galeria/evento/${e.id}`} />
                   {e.link && (
