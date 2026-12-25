@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useAuth } from "../auth";
 import { Login } from "./Cocoloto";
-import Logo from "../assets/logo-viscondes.png";
+import Logo from "../assets/logo-viscondes.webp";
 import { DESTINOS, nomeDestino } from "../content/destinos";
 import { DEMO, alterarEnvio, listarEnvios, urlFicheiro } from "../envios";
 import { alterarMensagem, listarMensagens } from "../mensagens";

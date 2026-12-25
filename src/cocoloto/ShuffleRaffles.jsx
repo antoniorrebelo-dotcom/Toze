@@ -1,5 +1,5 @@
 import React from "react";
-import Viscondes from "../assets/logo-viscondes.png";
+import Viscondes from "../assets/logo-viscondes.webp";
 import { apiFetch } from "../api";
 import { PRIZES } from "../content/premios";
 import "./ShuffleRaffles.css";

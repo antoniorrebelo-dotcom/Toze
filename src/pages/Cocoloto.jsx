@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useAuth } from "../auth";
 import RaffleGridSetup from "../cocoloto/RaffleGridSetup";
-import CocolotoLogo from "../assets/Logo_cocoloto.png";
+import CocolotoLogo from "../assets/Logo_cocoloto.webp";
 import { REGRAS } from "../content/regras";
 import { PRIZES } from "../content/premios";
 import Galeria from "../components/Galeria";

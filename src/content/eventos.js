@@ -4,7 +4,7 @@
 //  "fotos" (opcional): lista de fotos para a galeria do evento.
 //  "videos" (opcional): vídeos para a galeria, como nos anos de Carnaval.
 // ============================================================
-import CocolotoLogo from "../assets/Logo_cocoloto.png";
+import CocolotoLogo from "../assets/Logo_cocoloto.webp";
 import ComedyCartaz from "../assets/evento-comedy-session.jpg";
 import RallyPlaca from "../assets/evento-rally-carrinhos.webp";
 import SunsetLogo from "../assets/evento-sunset.webp";

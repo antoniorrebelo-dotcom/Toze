@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
-import Logo from "../assets/logo-viscondes.png";
+import Logo from "../assets/logo-viscondes.webp";
 import LogoAntigo from "../assets/logo-viscondes-antigo.webp";
 import { EVENTOS } from "../content/eventos";
 import { CARNAVAL } from "../content/carnaval";

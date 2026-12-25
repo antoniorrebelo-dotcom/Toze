@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import Logo from "../assets/logo-viscondes.png";
+import Logo from "../assets/logo-viscondes.webp";
 
 export default function NotFound() {
   return (
