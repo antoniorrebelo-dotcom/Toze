@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import Logo from "../assets/logo-viscondes.png";
+import FotoGrupo from "../assets/carnaval-2026-fb-2.jpg";
 import { HISTORIA } from "../content/grupo";
 import { PALMARES } from "../content/carnaval";
 
@@ -14,10 +14,11 @@ export default function Grupo() {
               Fundados em 2007 em Salreu, e a desfilar no Carnaval de Estarreja desde 2008.
             </p>
           </div>
-          <div className="cartaz grupo-retrato" aria-hidden="true">
+          <figure className="cartaz grupo-foto">
             <span className="fita" />
-            <img src={Logo} alt="" />
-          </div>
+            <img src={FotoGrupo} alt="O grupo d'Os Viscondes reunido à noite em frente a uma capela" width="590" height="443" />
+            <figcaption>Os Viscondes em 2026</figcaption>
+          </figure>
         </div>
       </section>
 

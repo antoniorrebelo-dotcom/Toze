@@ -1,13 +1,31 @@
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
-import Logo from "../assets/logo-viscondes.png";
+import Logo from "../assets/logo-viscondes.webp";
 import LogoAntigo from "../assets/logo-viscondes-antigo.webp";
 import { EVENTOS } from "../content/eventos";
 import { CARNAVAL } from "../content/carnaval";
 import MaquinaNodoa from "../components/MaquinaNodoa";
+import { miniatura } from "../miniaturas";
 import ContagemCarnaval from "../components/ContagemCarnaval";
 import VideoInicio from "../assets/inicio-video.mp4";
 import VideoInicioCapa from "../assets/inicio-video-capa.jpg";
+import VideoInicioLeve from "../assets/inicio-video-leve.mp4";
+import M2026 from "../assets/carnaval-2026-fb-10.jpg";
+import M2025 from "../assets/carnaval-2025-z-2.jpg";
+import M2024 from "../assets/carnaval-2024-6.jpg";
+import M2023 from "../assets/carnaval-2023-z-13.jpg";
+import M2018 from "../assets/carnaval-2018-fb-21.jpg";
+import M2017 from "../assets/carnaval-2017-fb-7.jpg";
+
+// Uma foto de cada um de seis Carnavais: leva à galeria desse ano.
+const MOMENTOS = [
+  { ano: 2026, src: M2026 },
+  { ano: 2025, src: M2025 },
+  { ano: 2024, src: M2024 },
+  { ano: 2023, src: M2023 },
+  { ano: 2018, src: M2018 },
+  { ano: 2017, src: M2017 },
+];
 
 export default function Home() {
   // Os três Carnavais mais recentes, incluindo o que aí vem ("Em breve").
@@ -24,14 +42,18 @@ export default function Home() {
         <video
           ref={video}
           className="hero-fundo"
-          src={VideoInicio}
           poster={VideoInicioCapa}
           autoPlay
           muted
           loop
           playsInline
+          preload="auto"
           aria-hidden="true"
-        />
+        >
+          {/* no telemóvel, uma versão mais leve (o ecrã é pequeno e os dados móveis contam) */}
+          <source src={VideoInicioLeve} type="video/mp4" media="(max-width: 700px)" />
+          <source src={VideoInicio} type="video/mp4" />
+        </video>
         <div className="hero-veu" aria-hidden="true" />
         <div className="container hero-inner">
           <div>
@@ -87,6 +109,29 @@ export default function Home() {
             ))}
           </div>
         </div>
+      </section>
+
+      <section className="bloco momentos-bloco" aria-labelledby="momentos-titulo">
+        <div className="container">
+          <div className="bloco-topo">
+            <h2 className="titulo" id="momentos-titulo">
+              Na rua
+            </h2>
+            <Link className="btn" to="/contactos?fotos">
+              Tem fotos nossas? Envie
+            </Link>
+          </div>
+        </div>
+        <ul className="momentos">
+          {MOMENTOS.map((m) => (
+            <li key={m.ano}>
+              <Link to={`/galeria/carnaval/${m.ano}`}>
+                <img src={miniatura(m.src)} alt={`Os Viscondes no Carnaval ${m.ano}`} loading="lazy" width="480" height="320" />
+                <span>{m.ano}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="bloco bloco-roxo">

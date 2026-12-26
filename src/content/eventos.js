@@ -4,7 +4,7 @@
 //  "fotos" (opcional): lista de fotos para a galeria do evento.
 //  "videos" (opcional): vídeos para a galeria, como nos anos de Carnaval.
 // ============================================================
-import CocolotoLogo from "../assets/Logo_cocoloto.png";
+import CocolotoLogo from "../assets/Logo_cocoloto.webp";
 import ComedyCartaz from "../assets/evento-comedy-session.jpg";
 import RallyPlaca from "../assets/evento-rally-carrinhos.webp";
 import SunsetLogo from "../assets/evento-sunset.webp";
@@ -31,6 +31,8 @@ export const EVENTOS = [
     resumo: "Noite de stand-up com humoristas convidados. Já vai em 3 edições.",
     icon: "🎤",
     image: ComedyCartaz,
+    imageW: 830,
+    imageH: 560,
     imageAlt: "Os Viscondes Comedy Session",
     text:
       "Uma noite de stand-up e boa disposição organizada pelos Viscondes, com " +
@@ -42,17 +44,19 @@ export const EVENTOS = [
   {
     id: "cocoloto",
     name: "Cocoloto",
-    resumo: "A vaca decide quem ganha. 13.ª edição em 2026.",
+    resumo: "A vaca decide quem ganha. Todos os anos pelo São Martinho.",
     icon: "🐄",
     image: CocolotoLogo,
+    imageW: 673,
+    imageH: 549,
     text:
       "O sorteio mais imprevisível de Salreu! Compra-se um número, a vaca entra no " +
       "campo dividido em quadrados e o primeiro quadrado onde ela fizer cocó dita " +
-      "o vencedor. Em 2026 realiza-se a 13.ª edição.",
-    when: "",
+      "o vencedor. Em 2026 realizou-se a 13.ª edição.",
+    when: "Todos os anos, nas festas de São Martinho",
     where: "Salreu",
     color: "#0a8a3c",
-    link: { to: "/cocoloto", label: "Regras e sorteio" },
+    link: { to: "/cocoloto", label: "Tudo sobre o Cocoloto" },
   },
   {
     id: "biketour",
@@ -60,6 +64,8 @@ export const EVENTOS = [
     resumo: "Salreu de bicicleta, tasca a tasca.",
     icon: "🚴",
     image: BikeTourLogo,
+    imageW: 632,
+    imageH: 640,
     imageAlt: "Logótipo do BikeTour dos Viscondes: o Visconde de bicicleta, de caneca de cerveja na mão, ao lado de um barril",
     text:
       "Passeio de bicicleta aberto a todos, em ritmo de convívio, por Salreu, " +
@@ -74,6 +80,8 @@ export const EVENTOS = [
     resumo: "1.ª edição em 2026, na Festa Náutica de Salreu.",
     icon: "🛒",
     image: RallyPlaca,
+    imageW: 900,
+    imageH: 476,
     imageAlt: "Placa do 1.º Rally de Carrinhos de Mão",
     text:
       "A corrida de carrinhos de mão teve a 1.ª edição em 2026, coorganizada por Os Viscondes " +
@@ -103,6 +111,8 @@ export const EVENTOS = [
     resumo: "Música e pôr do sol.",
     icon: "🌅",
     image: SunsetLogo,
+    imageW: 567,
+    imageH: 700,
     imagePequena: true,
     imageAlt: "Logótipo da Sunset \u201cA Turbinar\u201d: o Visconde e a foca a fazer de DJ",
     text:

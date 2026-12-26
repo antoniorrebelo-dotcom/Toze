@@ -19,7 +19,7 @@ export default function GaleriaPagina() {
       ativo = false;
     };
   }, [destino]);
-  let titulo, sub, fotos, videos = [], voltar, voltarTexto;
+  let titulo, sub, fotos, videos = [], voltar, voltarTexto, maisRecente, maisAntigo;
   if (tipo === "carnaval") {
     const c = DESFILES.find((d) => String(d.year) === id);
     if (c) {
@@ -27,6 +27,9 @@ export default function GaleriaPagina() {
       sub = c.marcha ? `${c.corso.tema} · ${c.marcha.tema}` : c.corso.tema;
       fotos = c.fotos || [];
       videos = c.videos || [];
+      const i = DESFILES.indexOf(c);
+      maisRecente = DESFILES[i - 1];
+      maisAntigo = DESFILES[i + 1];
     }
     voltar = "/carnaval";
     voltarTexto = "Carnaval";
@@ -56,10 +59,14 @@ export default function GaleriaPagina() {
 
       {videos.length > 0 && (
         <div className="galeria-videos">
-          {videos.map((v) => (
+          {videos.map((v, i) => (
             <figure key={v.src || v.youtube} className={v.youtube ? (v.vertical ? "yt yt-vertical" : "yt") : ""}>
               {v.youtube ? (
-                <VideoYouTube id={v.youtube} titulo={v.alt} vertical={v.vertical} />
+                <VideoYouTube
+                  id={v.youtube}
+                  titulo={videos.filter((o) => o.alt === v.alt).length > 1 ? `${v.alt} (${videos.filter((o) => o.alt === v.alt).indexOf(v) + 1})` : v.alt}
+                  vertical={v.vertical}
+                />
               ) : (
                 <video src={v.src} poster={v.capa} controls playsInline preload="none" aria-label={v.alt} />
               )}
@@ -71,6 +78,22 @@ export default function GaleriaPagina() {
         <Galeria fotos={fotos} />
       ) : videos.length || !titulo ? null : (
         <p className="papel galeria-vazia">Ainda não há fotos aqui.</p>
+      )}
+      {(maisRecente || maisAntigo) && (
+        <nav className="galeria-anos" aria-label="Outros anos">
+          {maisAntigo ? (
+            <Link className="btn btn-ghost" to={`/galeria/carnaval/${maisAntigo.year}`}>
+              ← {maisAntigo.year}
+            </Link>
+          ) : (
+            <span />
+          )}
+          {maisRecente && (
+            <Link className="btn btn-ghost" to={`/galeria/carnaval/${maisRecente.year}`}>
+              {maisRecente.year} →
+            </Link>
+          )}
+        </nav>
       )}
       {titulo && (
         <div className="galeria-enviar">

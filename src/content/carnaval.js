@@ -19,9 +19,9 @@
 //
 //  O resumo de vitórias no topo da página é calculado sozinho a partir daqui.
 // ============================================================
-import Kanal from "../assets/carnaval-2023-kanal.png";
-import ZeDaTripla from "../assets/carnaval-2023-ze-da-tripla.png";
-import Surrascar from "../assets/carnaval-2024-surrascar.png";
+import Kanal from "../assets/carnaval-2023-kanal.webp";
+import ZeDaTripla from "../assets/carnaval-2023-ze-da-tripla.webp";
+import Surrascar from "../assets/carnaval-2024-surrascar.webp";
 import Corso2024a from "../assets/carnaval-2024-3.jpg";
 import Corso2024b from "../assets/carnaval-2024-2.jpg";
 import Corso2024c from "../assets/carnaval-2024-1.jpg";
@@ -36,7 +36,7 @@ import Corso2024_11 from "../assets/carnaval-2024-11.jpg";
 import Corso2024_12 from "../assets/carnaval-2024-12.jpg";
 import Video2024 from "../assets/carnaval-2024-video.mp4";
 import Video2024Capa from "../assets/carnaval-2024-video-capa.jpg";
-import OlhoVisconde from "../assets/carnaval-2026-olho-visconde.png";
+import OlhoVisconde from "../assets/carnaval-2026-olho-visconde.webp";
 import Turbinar from "../assets/carnaval-2025-turbinar.webp";
 import SalreuWinterGames from "../assets/carnaval-2020-salreu-winter-games.webp";
 import Corso2020_1 from "../assets/carnaval-2020-1.jpg";

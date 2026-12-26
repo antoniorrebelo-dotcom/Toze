@@ -10,6 +10,7 @@ import { CocolotoHome, CocolotoRegras, CocolotoGestao } from "./pages/Cocoloto";
 import NotFound from "./pages/NotFound";
 import Contactos from "./pages/Contactos";
 import GestaoEnvios from "./pages/GestaoEnvios";
+import Gestao from "./pages/Gestao";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -41,6 +42,7 @@ export default function App() {
           <Route path="cocoloto/gestao" element={<CocolotoGestao />} />
           <Route path="contactos" element={<Contactos />} />
           <Route path="enviar" element={<IrParaEnvio />} />
+          <Route path="gestao" element={<Gestao />} />
           <Route path="gestao/envios" element={<GestaoEnvios />} />
           <Route path="*" element={<NotFound />} />
         </Route>

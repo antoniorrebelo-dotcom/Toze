@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useAuth } from "../auth";
 import { Login } from "./Cocoloto";
-import Logo from "../assets/logo-viscondes.png";
+import Logo from "../assets/logo-viscondes.webp";
 import { DESTINOS, nomeDestino } from "../content/destinos";
 import { DEMO, alterarEnvio, listarEnvios, urlFicheiro } from "../envios";
 import { alterarMensagem, listarMensagens } from "../mensagens";
@@ -16,8 +16,8 @@ export default function GestaoEnvios() {
     if (!user)
       return (
         <Login
-          voltar="/"
-          voltarTexto="Início"
+          voltar="/gestao"
+          voltarTexto="Área da organização"
           texto="As mensagens e as fotos enviadas pelo público são só para a organização."
           logo={Logo}
           logoAlt="Os Viscondes"

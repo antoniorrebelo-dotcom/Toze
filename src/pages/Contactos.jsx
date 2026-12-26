@@ -16,6 +16,8 @@ export default function Contactos() {
   useEffect(() => {
     if (params.get("para") || params.get("fotos") !== null) {
       document.getElementById("enviar-fotos")?.scrollIntoView({ block: "start" });
+    } else if (params.get("assunto")) {
+      document.getElementById("mensagem")?.scrollIntoView({ block: "start" });
     }
   }, [params]);
   return (
@@ -60,7 +62,7 @@ export default function Contactos() {
           .
         </p>
       </section>
-      <FormMensagem />
+      <FormMensagem assuntoInicial={ASSUNTOS.includes(params.get("assunto")) ? params.get("assunto") : ""} />
       <FormEnvio params={params} />
     </>
   );
@@ -73,10 +75,10 @@ const irPara = (id) => (e) => {
   document.getElementById(id)?.scrollIntoView({ behavior: reduzido ? "auto" : "smooth", block: "start" });
 };
 
-function FormMensagem() {
+function FormMensagem({ assuntoInicial = "" }) {
   const [nome, setNome] = useState("");
   const [resposta, setResposta] = useState("");
-  const [assunto, setAssunto] = useState("");
+  const [assunto, setAssunto] = useState(assuntoInicial);
   const [texto, setTexto] = useState("");
   const [armadilha, setArmadilha] = useState("");
   const [estado, setEstado] = useState(""); // "" | "a enviar" | "ok"

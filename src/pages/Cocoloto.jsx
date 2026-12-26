@@ -1,61 +1,109 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useAuth } from "../auth";
 import RaffleGridSetup from "../cocoloto/RaffleGridSetup";
-import CocolotoLogo from "../assets/Logo_cocoloto.png";
+import CocolotoLogo from "../assets/Logo_cocoloto.webp";
 import { REGRAS } from "../content/regras";
 import { PRIZES } from "../content/premios";
+import Galeria from "../components/Galeria";
+import { envioPublicos, urlFicheiro } from "../envios";
 
-// /cocoloto — escolher entre as regras (público) e a gestão (com login)
+// /cocoloto — tudo sobre o Cocoloto: o que é, quando, regras, prémios, rifas e fotos.
 export function CocolotoHome() {
+  const [fotos, setFotos] = useState([]);
+  useEffect(() => {
+    let ativo = true;
+    envioPublicos("evento-cocoloto").then((l) => ativo && setFotos(l));
+    return () => {
+      ativo = false;
+    };
+  }, []);
+  const galeria = fotos
+    .filter((f) => f.tipo === "foto")
+    .map((f) => ({ src: urlFicheiro(f.id), alt: f.nome ? `Cocoloto, foto de ${f.nome}` : "Cocoloto" }));
+
   return (
-    <section className="container section coco-home">
-      <img src={CocolotoLogo} alt="13.º Cócóloto Os Viscondes, Salreu 2026" className="coco-logo" />
-      <div className="coco-choices">
-        <Link to="/cocoloto/regras" className="coco-choice" style={{ "--c": "var(--laranja)" }}>
-          <span className="coco-title">Regras</span>
-          <span className="coco-sub">Como funciona o Cocoloto e quais são os prémios</span>
-        </Link>
-        <Link to="/cocoloto/gestao" className="coco-choice" style={{ "--c": "var(--papel)" }}>
-          <span className="coco-title">Gestão do sorteio</span>
-          <span className="coco-sub">Área reservada à organização</span>
-        </Link>
-      </div>
-    </section>
+    <>
+      <section className="container section coco-topo">
+        <img src={CocolotoLogo} alt="13.º Cócóloto Os Viscondes, Salreu 2026" className="coco-logo" width="673" height="549" />
+        <div>
+          <h1 className="titulo-pagina">Cocoloto</h1>
+          <p className="papel coco-lead">
+            O sorteio mais imprevisível de Salreu. Compra-se uma rifa, a vaca entra no campo dividido em
+            quadrados e o primeiro quadrado onde ela fizer cocó dita o vencedor.
+          </p>
+          <dl className="coco-factos">
+            <div>
+              <dt>Quando</dt>
+              <dd>Todos os anos, nas festas de São Martinho</dd>
+            </div>
+            <div>
+              <dt>Onde</dt>
+              <dd>Salreu</dd>
+            </div>
+            <div>
+              <dt>Edições</dt>
+              <dd>13, a última em 2026</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section className="container section coco-regras" id="regras">
+        <div className="coco-colunas">
+          <div>
+            <h2 className="titulo">Como funciona</h2>
+            <ol className="regras-lista">
+              {REGRAS.itens.map((r) => (
+                <li key={r}>{r}</li>
+              ))}
+            </ol>
+          </div>
+          <div>
+            <h2 className="titulo">Prémios</h2>
+            <ol className="premios-lista">
+              {PRIZES.map((p, i) => (
+                <li key={p.name} style={{ "--c": p.color }}>
+                  <span className="premio-pos">{i + 1}.º</span> {p.name}
+                </li>
+              ))}
+            </ol>
+            <div className="coco-rifa">
+              <p>
+                <strong>Quer uma rifa?</strong> Fale connosco e dizemos-lhe onde a encontrar.
+              </p>
+              <Link className="btn" to="/contactos?assunto=Cocoloto">
+                Perguntar pelas rifas
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="container section coco-fotos">
+        <h2 className="titulo">Fotos</h2>
+        {galeria.length > 0 ? (
+          <Galeria fotos={galeria} />
+        ) : (
+          <p className="papel">Ainda não há fotos do Cocoloto no site. Tem alguma? Ajude-nos a juntá-las.</p>
+        )}
+        <p className="coco-enviar">
+          <Link className="btn" to="/contactos?para=evento-cocoloto">
+            Enviar fotos do Cocoloto
+          </Link>
+        </p>
+      </section>
+    </>
   );
 }
 
-// /cocoloto/regras — público
+// /cocoloto/regras — endereço antigo: as regras estão agora na página do Cocoloto.
 export function CocolotoRegras() {
-  return (
-    <section className="container section coco-regras">
-      <p className="back-link">
-        <Link to="/cocoloto">← Cocoloto</Link>
-      </p>
-      <h1 className="titulo-pagina">Regras do Cocoloto</h1>
-
-      {REGRAS.video && (
-        <div className="video-wrap">
-          <video src={REGRAS.video} controls playsInline preload="metadata" />
-        </div>
-      )}
-
-      <ol className="regras-lista">
-        {REGRAS.itens.map((r) => (
-          <li key={r}>{r}</li>
-        ))}
-      </ol>
-
-      <h2 className="titulo">Prémios</h2>
-      <ol className="premios-lista">
-        {PRIZES.map((p, i) => (
-          <li key={p.name} style={{ "--c": p.color }}>
-            <span className="premio-pos">{i + 1}.º</span> {p.name}
-          </li>
-        ))}
-      </ol>
-    </section>
-  );
+  useEffect(() => {
+    const t = setTimeout(() => document.getElementById("regras")?.scrollIntoView({ block: "start" }), 50);
+    return () => clearTimeout(t);
+  }, []);
+  return <CocolotoHome />;
 }
 
 // /cocoloto/gestao — com login
@@ -74,8 +122,8 @@ export function CocolotoGestao() {
 }
 
 export function Login({
-  voltar = "/cocoloto",
-  voltarTexto = "Cocoloto",
+  voltar = "/gestao",
+  voltarTexto = "Área da organização",
   texto = "A gestão do sorteio do Cocoloto é só para a organização.",
   logo = CocolotoLogo,
   logoAlt = "Cocoloto Os Viscondes",

@@ -1,6 +1,6 @@
 import React from "react";
 import ShowRaffles from "./ShuffleRaffles";
-import CocolotoLogo from "../assets/Logo_cocoloto.png";
+import CocolotoLogo from "../assets/Logo_cocoloto.webp";
 import { apiFetch } from "../api";
 import "./RaffleGridSetup.css";
 

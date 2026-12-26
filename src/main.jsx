@@ -4,6 +4,7 @@ import { HashRouter } from "react-router-dom";
 import { AuthProvider } from "./auth";
 import App from "./App";
 import ErrorBoundary from "./components/ErrorBoundary";
+import "./fonts.css";
 import "./styles.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
