@@ -682,24 +682,6 @@ p, dd, li { text-wrap: pretty; }
   .cartaz-ano img, .cartaz-ano .maquina-nodoa { height: 180px; }
 }
 
-/* Início: fila de fotos "Na rua" */
-.momentos-bloco { padding-bottom: 56px; }
-.momentos {
-  list-style: none; margin: 0; padding: 8px max(20px, calc((100vw - 1120px) / 2)) 22px;
-  display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x proximity;
-  scroll-padding: 0 max(20px, calc((100vw - 1120px) / 2));
-}
-.momentos li { flex: 0 0 clamp(240px, 30vw, 360px); scroll-snap-align: start; }
-.momentos li:nth-child(odd) a { transform: rotate(-1.5deg); }
-.momentos li:nth-child(even) a { transform: rotate(1.2deg); }
-.momentos a {
-  display: block; background: var(--papel); border: var(--borda); box-shadow: 5px 5px 0 var(--tinta);
-  padding: 10px 10px 8px; color: var(--tinta); text-decoration: none; transition: transform .15s;
-}
-.momentos a:focus-visible { transform: rotate(0) translateY(-3px); }
-.momentos img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
-.momentos span { display: block; font: 900 30px/1.1 var(--font-display); padding-top: 6px; }
-
 /* O Grupo: foto do grupo em vez do logótipo */
 .grupo-foto { position: relative; margin: 0; width: min(520px, 100%); justify-self: center; transform: rotate(2deg); }
 .grupo-foto img { display: block; width: 100%; height: auto; aspect-ratio: 590 / 443; object-fit: cover; }
@@ -792,7 +774,6 @@ p, dd, li { text-wrap: pretty; }
   .faixa-anos button:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--tinta); }
   .enviar-zona:hover { background: #e6f6dc; }
   .contactos-lista a:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--tinta); }
-  .momentos a:hover { transform: rotate(0) translateY(-3px); }
 }
 /* Sem o flash cinzento do toque (os botões já têm o seu próprio "afundar" ao carregar) */
 html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
@@ -804,7 +785,7 @@ button, [role="button"], .btn, .faixa-anos button, .mensagem-assuntos span { -we
 input, select, textarea { font-size: max(16px, 1em); }
 .gestao-info select { font-size: 16px; }
 /* Feedback ao tocar (no telemóvel não há "passar o rato") */
-.cartaz-ano:active, .contactos-lista a:active, .coco-choice:active, .momentos a:active, .faixa-anos button:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--tinta); }
+.cartaz-ano:active, .contactos-lista a:active, .coco-choice:active, .faixa-anos button:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--tinta); }
 /* textos imprevisíveis (nomes, emails, mensagens): partem em vez de rebentar o cartão */
 .gestao-info p, .gestao-msg-topo, .gestao-msg-topo a, .contactos-valor, .enviar-obrigado { overflow-wrap: anywhere; }
 .gestao-botoes { flex-wrap: wrap; }
