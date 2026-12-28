@@ -791,4 +791,4 @@ input, select, textarea { font-size: max(16px, 1em); }
 .gestao-botoes { flex-wrap: wrap; }
 
 /* Cocoloto: o vídeo de 2017 é pequeno (400 px); mostra-se um pouco maior no computador. */
-.coco-fotos .galeria-videos video { width: 640px; max-width: calc(100vw - 72px); max-height: none; height: auto; aspect-ratio: 400 / 224; }
+.coco-fotos .galeria-videos video { width: 800px; max-width: calc(100vw - 72px); max-height: none; height: auto; aspect-ratio: 16 / 9; }
