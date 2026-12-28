@@ -6,6 +6,8 @@
 // ============================================================
 import CocolotoLogo from "../assets/Logo_cocoloto.webp";
 import ComedyCartaz from "../assets/evento-comedy-session.jpg";
+import ComedyVideo1 from "../assets/comedy-video-1.mp4";
+import ComedyVideo1Capa from "../assets/comedy-video-1-capa.jpg";
 import RallyPlaca from "../assets/evento-rally-carrinhos.webp";
 import SunsetLogo from "../assets/evento-sunset.webp";
 import BikeTourLogo from "../assets/evento-biketour.webp";
@@ -40,6 +42,9 @@ export const EVENTOS = [
     when: "",
     where: "Associação Cultural de Salreu",
     color: "#5b2a75",
+    videos: [
+      { src: ComedyVideo1, capa: ComedyVideo1Capa, alt: "Vídeo da Comedy Session" },
+    ],
   },
   {
     id: "cocoloto",
