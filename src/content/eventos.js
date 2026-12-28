@@ -20,8 +20,6 @@ import BikeFoto9 from "../assets/biketour-9.jpg";
 import BikeFoto10 from "../assets/biketour-10.jpg";
 import BikeFoto11 from "../assets/biketour-11.jpg";
 import BikeFoto12 from "../assets/biketour-12.jpg";
-import CocolotoVideo2025 from "../assets/cocoloto-video-2025.mp4";
-import CocolotoVideo2025Capa from "../assets/cocoloto-video-2025-capa.jpg";
 import CocolotoVideo2017 from "../assets/cocoloto-video-2017.mp4";
 import CocolotoVideo2017Capa from "../assets/cocoloto-video-2017-capa.jpg";
 import RallyPlaca from "../assets/evento-rally-carrinhos.webp";
@@ -80,7 +78,6 @@ export const EVENTOS = [
     link: { to: "/cocoloto", label: "Tudo sobre o Cocoloto" },
     videos: [
       { src: CocolotoVideo2017, capa: CocolotoVideo2017Capa, alt: "Vídeo do 6.º Cocoloto, em 2017" },
-      { src: CocolotoVideo2025, capa: CocolotoVideo2025Capa, alt: "Venda das rifas do Cocoloto 2025, no Café Boavista" },
     ],
   },
   {
