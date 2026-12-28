@@ -8,6 +8,8 @@ import CocolotoLogo from "../assets/Logo_cocoloto.webp";
 import ComedyCartaz from "../assets/evento-comedy-session.jpg";
 import ComedyVideo1 from "../assets/comedy-video-1.mp4";
 import ComedyVideo1Capa from "../assets/comedy-video-1-capa.jpg";
+import CocolotoVideo2017 from "../assets/cocoloto-video-2017.mp4";
+import CocolotoVideo2017Capa from "../assets/cocoloto-video-2017-capa.jpg";
 import RallyPlaca from "../assets/evento-rally-carrinhos.webp";
 import SunsetLogo from "../assets/evento-sunset.webp";
 import BikeTourLogo from "../assets/evento-biketour.webp";
@@ -62,6 +64,9 @@ export const EVENTOS = [
     where: "Salreu",
     color: "#0a8a3c",
     link: { to: "/cocoloto", label: "Tudo sobre o Cocoloto" },
+    videos: [
+      { src: CocolotoVideo2017, capa: CocolotoVideo2017Capa, alt: "Vídeo do 6.º Cocoloto, em 2017" },
+    ],
   },
   {
     id: "biketour",

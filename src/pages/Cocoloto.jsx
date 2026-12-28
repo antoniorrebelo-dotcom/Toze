@@ -7,6 +7,9 @@ import { REGRAS } from "../content/regras";
 import { PRIZES } from "../content/premios";
 import Galeria from "../components/Galeria";
 import { envioPublicos, urlFicheiro } from "../envios";
+import { EVENTOS } from "../content/eventos";
+
+const VIDEOS_COCOLOTO = EVENTOS.find((e) => e.id === "cocoloto")?.videos || [];
 
 // /cocoloto — tudo sobre o Cocoloto: o que é, quando, regras, prémios, rifas e fotos.
 export function CocolotoHome() {
@@ -81,7 +84,16 @@ export function CocolotoHome() {
       </section>
 
       <section className="container section coco-fotos">
-        <h2 className="titulo">Fotos</h2>
+        <h2 className="titulo">Fotos e vídeos</h2>
+        {VIDEOS_COCOLOTO.length > 0 && (
+          <div className="galeria-videos">
+            {VIDEOS_COCOLOTO.map((v) => (
+              <figure key={v.src}>
+                <video src={v.src} poster={v.capa} controls playsInline preload="none" aria-label={v.alt} />
+              </figure>
+            ))}
+          </div>
+        )}
         {galeria.length > 0 ? (
           <Galeria fotos={galeria} />
         ) : (
