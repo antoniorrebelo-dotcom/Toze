@@ -36,6 +36,10 @@ import Corso2024_11 from "../assets/carnaval-2024-11.jpg";
 import Corso2024_12 from "../assets/carnaval-2024-12.jpg";
 import Video2024 from "../assets/carnaval-2024-video.mp4";
 import Video2024Capa from "../assets/carnaval-2024-video-capa.jpg";
+import Video2026 from "../assets/carnaval-2026-video.mp4";
+import Video2026Capa from "../assets/carnaval-2026-video-capa.jpg";
+import Video2023 from "../assets/carnaval-2023-video.mp4";
+import Video2023Capa from "../assets/carnaval-2023-video-capa.jpg";
 import OlhoVisconde from "../assets/carnaval-2026-olho-visconde.webp";
 import Turbinar from "../assets/carnaval-2025-turbinar.webp";
 import SalreuWinterGames from "../assets/carnaval-2020-salreu-winter-games.webp";
@@ -436,6 +440,9 @@ export const CARNAVAL = [
       { src: Z2026_19, alt: "Carnaval 2026" },
       { src: Z2026_20, alt: "Carnaval 2026" },
     ],
+    videos: [
+      { src: Video2026, capa: Video2026Capa, alt: "Vídeo do Carnaval 2026" },
+    ],
   },
   {
     year: 2025,
@@ -546,6 +553,9 @@ export const CARNAVAL = [
       { src: Z2023_19, alt: "Carnaval 2023" },
       { src: Z2023_20, alt: "Carnaval 2023" },
       { src: Z2023_21, alt: "Carnaval 2023" },
+    ],
+    videos: [
+      { src: Video2023, capa: Video2023Capa, alt: "Os Viscondes na RTP1 com o tema do Carnaval 2023" },
     ],
   },
   {
@@ -743,6 +753,7 @@ export const CARNAVAL = [
       { youtube: "829PG-0CcZk", alt: "Vídeo do Carnaval 2016" },
       { youtube: "e9wGQc14iy4", alt: "Vídeo do Carnaval 2016" },
       { youtube: "DP-27z0Ggj4", alt: "Vídeo do Carnaval 2016" },
+      { youtube: "WcFXX8iUYKs", alt: "Vídeo do Carnaval 2016" },
       { youtube: "POobwwrdPso", vertical: true, alt: "Vídeo do Carnaval 2016" },
     ],
     fotos: [
@@ -889,6 +900,7 @@ export const CARNAVAL = [
     publico: false,
     videos: [
       { youtube: "9y0uTpH33Qg", alt: "Vídeo do Carnaval 2010" },
+      { youtube: "PSEITueVQ5I", alt: "Vídeo do Carnaval 2010" },
     ],
     fotos: [
       { src: Corso2010_1, alt: "Carnaval 2010" },
