@@ -386,8 +386,9 @@ export const CARNAVAL = [
     brevemente: "Em breve",
     corso: { tema: "No melhor Visconde cai a nódoa", lugar: null },
     text:
-      "O Visconde foi parar à máquina de lavar: cartola, bigode, caneca e coxa de frango, " +
-      "tudo a rodar no tambor. Uma nódoa na casaca e muita espuma. Vem aí!",
+      "O Visconde vai fazer 20 anos e o seu 18.º desfile, atingindo assim a maioridade carnavalesca. " +
+      "Está, portanto, na hora de lavar a sua roupa suja: cartola, bigode, caneca e coxa de frango, " +
+      "tudo a rodar no tambor. Vem aí!",
     animacao: "nodoa",
     accent: "#2a9fb8",
   },
