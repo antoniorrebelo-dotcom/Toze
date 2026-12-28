@@ -6,7 +6,7 @@ from PIL import Image, ImageOps
 os.makedirs("src/assets/mini", exist_ok=True)
 for f in glob.glob("src/assets/*.jpg"):
     nome = os.path.basename(f)
-    if not (nome.startswith("carnaval-") or nome.startswith("rally-carrinhos")) or "capa" in nome:
+    if not (nome.startswith("carnaval-") or nome.startswith("rally-carrinhos") or nome.startswith("biketour-")) or "capa" in nome:
         continue
     out = os.path.join("src/assets/mini", nome)
     if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(f):

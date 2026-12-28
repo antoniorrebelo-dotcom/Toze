@@ -8,6 +8,18 @@ import CocolotoLogo from "../assets/Logo_cocoloto.webp";
 import ComedyCartaz from "../assets/evento-comedy-session.jpg";
 import ComedyVideo1 from "../assets/comedy-video-1.mp4";
 import ComedyVideo1Capa from "../assets/comedy-video-1-capa.jpg";
+import BikeFoto1 from "../assets/biketour-1.jpg";
+import BikeFoto2 from "../assets/biketour-2.jpg";
+import BikeFoto3 from "../assets/biketour-3.jpg";
+import BikeFoto4 from "../assets/biketour-4.jpg";
+import BikeFoto5 from "../assets/biketour-5.jpg";
+import BikeFoto6 from "../assets/biketour-6.jpg";
+import BikeFoto7 from "../assets/biketour-7.jpg";
+import BikeFoto8 from "../assets/biketour-8.jpg";
+import BikeFoto9 from "../assets/biketour-9.jpg";
+import BikeFoto10 from "../assets/biketour-10.jpg";
+import BikeFoto11 from "../assets/biketour-11.jpg";
+import BikeFoto12 from "../assets/biketour-12.jpg";
 import CocolotoVideo2017 from "../assets/cocoloto-video-2017.mp4";
 import CocolotoVideo2017Capa from "../assets/cocoloto-video-2017-capa.jpg";
 import RallyPlaca from "../assets/evento-rally-carrinhos.webp";
@@ -83,6 +95,20 @@ export const EVENTOS = [
     when: "",
     where: "",
     color: "#ef7d00",
+    fotos: [
+      { src: BikeFoto1, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto2, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto3, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto4, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto5, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto6, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto7, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto8, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto9, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto10, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto11, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto12, alt: "BikeTour dos Viscondes" },
+    ],
   },
   {
     id: "rally-carrinhos",
