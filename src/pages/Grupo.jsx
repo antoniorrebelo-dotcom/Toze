@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import FotoGrupo from "../assets/carnaval-2026-fb-2.jpg";
+import FotoGrupo from "../assets/grupo-2026.jpg";
 import { HISTORIA } from "../content/grupo";
 import { PALMARES } from "../content/carnaval";
 
@@ -16,7 +16,7 @@ export default function Grupo() {
           </div>
           <figure className="cartaz grupo-foto">
             <span className="fita" />
-            <img src={FotoGrupo} alt="O grupo d'Os Viscondes reunido à noite em frente a uma capela" width="590" height="443" />
+            <img src={FotoGrupo} alt="O grupo d'Os Viscondes mascarado, todo junto numa rua" width="1200" height="900" />
             <figcaption>Os Viscondes em 2026</figcaption>
           </figure>
         </div>
