@@ -20,6 +20,7 @@ import BikeFoto9 from "../assets/biketour-9.jpg";
 import BikeFoto10 from "../assets/biketour-10.jpg";
 import BikeFoto11 from "../assets/biketour-11.jpg";
 import BikeFoto12 from "../assets/biketour-12.jpg";
+import BikeFoto13 from "../assets/biketour-13.jpg";
 import CocolotoVideo2017 from "../assets/cocoloto-video-2017.mp4";
 import CocolotoVideo2017Capa from "../assets/cocoloto-video-2017-capa.jpg";
 import RallyPlaca from "../assets/evento-rally-carrinhos.webp";
@@ -108,6 +109,7 @@ export const EVENTOS = [
       { src: BikeFoto10, alt: "BikeTour dos Viscondes" },
       { src: BikeFoto11, alt: "BikeTour dos Viscondes" },
       { src: BikeFoto12, alt: "BikeTour dos Viscondes" },
+      { src: BikeFoto13, alt: "BikeTour dos Viscondes" },
     ],
   },
   {
