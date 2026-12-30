@@ -10,6 +10,7 @@ import { envioPublicos, urlFicheiro } from "../envios";
 import { EVENTOS } from "../content/eventos";
 
 const VIDEOS_COCOLOTO = EVENTOS.find((e) => e.id === "cocoloto")?.videos || [];
+const FOTOS_COCOLOTO = EVENTOS.find((e) => e.id === "cocoloto")?.fotos || [];
 
 // /cocoloto — tudo sobre o Cocoloto: o que é, quando, regras, prémios, rifas e fotos.
 export function CocolotoHome() {
@@ -21,9 +22,12 @@ export function CocolotoHome() {
       ativo = false;
     };
   }, []);
-  const galeria = fotos
-    .filter((f) => f.tipo === "foto")
-    .map((f) => ({ src: urlFicheiro(f.id), alt: f.nome ? `Cocoloto, foto de ${f.nome}` : "Cocoloto" }));
+  const galeria = [
+    ...FOTOS_COCOLOTO,
+    ...fotos
+      .filter((f) => f.tipo === "foto")
+      .map((f) => ({ src: urlFicheiro(f.id), alt: f.nome ? `Cocoloto, foto de ${f.nome}` : "Cocoloto" })),
+  ];
 
   return (
     <>

@@ -21,6 +21,25 @@ import BikeFoto10 from "../assets/biketour-10.jpg";
 import BikeFoto11 from "../assets/biketour-11.jpg";
 import BikeFoto12 from "../assets/biketour-12.jpg";
 import BikeFoto13 from "../assets/biketour-13.jpg";
+import Coco26Foto1 from "../assets/cocoloto-2026-1.jpg";
+import Coco26Foto2 from "../assets/cocoloto-2026-2.jpg";
+import Coco26Foto3 from "../assets/cocoloto-2026-3.jpg";
+import Coco26Foto4 from "../assets/cocoloto-2026-4.jpg";
+import Coco26Foto5 from "../assets/cocoloto-2026-5.jpg";
+import Coco26Foto6 from "../assets/cocoloto-2026-6.jpg";
+import Coco26Foto7 from "../assets/cocoloto-2026-7.jpg";
+import Coco26Foto8 from "../assets/cocoloto-2026-8.jpg";
+import Coco26Foto9 from "../assets/cocoloto-2026-9.jpg";
+import Coco26Foto10 from "../assets/cocoloto-2026-10.jpg";
+import ComedyFoto1 from "../assets/comedy-1.jpg";
+import ComedyFoto2 from "../assets/comedy-2.jpg";
+import ComedyFoto3 from "../assets/comedy-3.jpg";
+import ComedyFoto4 from "../assets/comedy-4.jpg";
+import ComedyFoto5 from "../assets/comedy-5.jpg";
+import ComedyFoto6 from "../assets/comedy-6.jpg";
+import ComedyFoto7 from "../assets/comedy-7.jpg";
+import ComedyFoto8 from "../assets/comedy-8.jpg";
+import ComedyFoto9 from "../assets/comedy-9.jpg";
 import CocolotoVideo2017 from "../assets/cocoloto-video-2017.mp4";
 import CocolotoVideo2017Capa from "../assets/cocoloto-video-2017-capa.jpg";
 import RallyPlaca from "../assets/evento-rally-carrinhos.webp";
@@ -60,6 +79,17 @@ export const EVENTOS = [
     videos: [
       { src: ComedyVideo1, capa: ComedyVideo1Capa, alt: "Vídeo da Comedy Session" },
     ],
+    fotos: [
+      { src: ComedyFoto1, alt: "Os Viscondes Comedy Session" },
+      { src: ComedyFoto2, alt: "Os Viscondes Comedy Session" },
+      { src: ComedyFoto3, alt: "Os Viscondes Comedy Session" },
+      { src: ComedyFoto4, alt: "Os Viscondes Comedy Session" },
+      { src: ComedyFoto5, alt: "Os Viscondes Comedy Session" },
+      { src: ComedyFoto6, alt: "Os Viscondes Comedy Session" },
+      { src: ComedyFoto7, alt: "Os Viscondes Comedy Session" },
+      { src: ComedyFoto8, alt: "Os Viscondes Comedy Session" },
+      { src: ComedyFoto9, alt: "Os Viscondes Comedy Session" },
+    ],
   },
   {
     id: "cocoloto",
@@ -79,6 +109,18 @@ export const EVENTOS = [
     link: { to: "/cocoloto", label: "Tudo sobre o Cocoloto" },
     videos: [
       { src: CocolotoVideo2017, capa: CocolotoVideo2017Capa, alt: "Vídeo do 6.º Cocoloto, em 2017" },
+    ],
+    fotos: [
+      { src: Coco26Foto1, alt: "Cocoloto 2026" },
+      { src: Coco26Foto2, alt: "Cocoloto 2026" },
+      { src: Coco26Foto3, alt: "Cocoloto 2026" },
+      { src: Coco26Foto4, alt: "Cocoloto 2026" },
+      { src: Coco26Foto5, alt: "Cocoloto 2026" },
+      { src: Coco26Foto6, alt: "Cocoloto 2026" },
+      { src: Coco26Foto7, alt: "Cocoloto 2026" },
+      { src: Coco26Foto8, alt: "Cocoloto 2026" },
+      { src: Coco26Foto9, alt: "Cocoloto 2026" },
+      { src: Coco26Foto10, alt: "Cocoloto 2026" },
     ],
   },
   {
